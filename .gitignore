@@ -1,0 +1,27 @@
+# macOS and Windows
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Local Cloudflare state and secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.dev.vars.example
+!.env.example
+
+# Local tooling
+node_modules/
+.npm/
+.cache/
+*.log
+*.tmp
+*.swp
+*~
+
+# Editor settings
+.vscode/
+.idea/
